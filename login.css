@@ -1,0 +1,71 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY LOGIN ONLY ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    height: 100vh;
+    background: rgb(255, 255, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* overlay gelap */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.55);
+    backdrop-filter: blur(5px);
+}
+
+/* login box */
+.login-box {
+    position: relative;
+    width: 350px;
+    padding: 35px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, #4f46e5, #9333ea);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 40px rgba(0,0,0,0.6);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+/* title */
+.login-box h2 {
+    margin-bottom: 20px;
+}
+
+/* input */
+.input-box {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* button */
+.btn {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgb(18, 3, 83);
+    color: white;
+    cursor: pointer;
+}
